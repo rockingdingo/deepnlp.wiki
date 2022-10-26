@@ -1,5 +1,3 @@
-Recent Original Blogs Contents on website www.deepnlp.org
-======================================================
 
 * Knowledge Graph Link Prediction Equations And Latex Code
 http://www.deepnlp.org/blog/knowledge-graph-link-prediction
